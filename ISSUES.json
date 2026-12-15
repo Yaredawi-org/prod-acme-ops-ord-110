@@ -5,10 +5,22 @@
       "github_issue_number": 1,
       "title": "[v1] Implement new_product: Build an equipment loan desk that approves requests up ",
       "body": "Order `ord-110` (Run `run-101`):\n\nBuild an equipment loan desk that approves requests up to $300 for 14 days, escalates anything above $300 to #it-ops, and runs daily overdue checks.\n\nFeedback: Initial build",
-      "status": "open",
+      "status": "closed",
       "labels": [
         "new_product",
         "v1"
+      ],
+      "closed_by_commit": "0592c7721a6a32cd3f9d103bab33dcc9dcb8b702"
+    },
+    {
+      "id": 2,
+      "github_issue_number": 2,
+      "title": "[v2] Implement change: Policy update: approval limit drops to $100 and window ",
+      "body": "Order `ord-112` (Run `run-verify-2`):\n\nPolicy update: approval limit drops to $100 and window changes to 7 days.\n\nFeedback: Initial build",
+      "status": "open",
+      "labels": [
+        "change",
+        "v2"
       ]
     }
   ]
