@@ -1,6 +1,6 @@
 {
   "product_id": "prod-acme-ops-ord-110",
-  "version": "v2",
+  "version": "v3",
   "client_name": "Acme Ops",
   "summary": "Build an equipment loan desk that approves requests up to $300 for 14 days, escalates anything above $300 to #it-ops, and runs daily overdue checks.",
   "target_language": "python",
@@ -149,6 +149,20 @@
       "source": "change_order",
       "is_default": false,
       "rationale": "Policy update: approval limit drops to $100 and window changes to 7 days."
+    },
+    {
+      "key": "window_days",
+      "value": 7,
+      "source": "change_order",
+      "is_default": false,
+      "rationale": "Policy update: approval limit drops to $100 and window changes to 7 days."
+    },
+    {
+      "key": "approval_limit_usd",
+      "value": 100.0,
+      "source": "change_order",
+      "is_default": false,
+      "rationale": "Policy update: approval limit drops to $100 and window changes to 7 days."
     }
   ],
   "policy_params": {
@@ -193,10 +207,21 @@
       "persona_id": "finance_lead",
       "question": "For this policy or workflow change, what exact thresholds, time windows, exceptions, or edge cases apply that were not explicitly spelled out in the change request?",
       "answer": "Any hardware request above $300 requires approval in #it-ops before provisioning. Pass idempotency_key on every mutating call."
+    },
+    {
+      "persona_id": "ops_lead",
+      "question": "For this policy or workflow change, what exact thresholds, time windows, exceptions, or edge cases apply that were not explicitly spelled out in the change request?",
+      "answer": "Standard equipment loans are within 14 days. Run schedule.overdue_check daily using virtual_now to flag overdue items in #it-ops."
+    },
+    {
+      "persona_id": "finance_lead",
+      "question": "For this policy or workflow change, what exact thresholds, time windows, exceptions, or edge cases apply that were not explicitly spelled out in the change request?",
+      "answer": "Any hardware request above $300 requires approval in #it-ops before provisioning. Pass idempotency_key on every mutating call."
     }
   ],
   "change_log": [
     "v1 initial specification compiled from 4 discovery Q&As.",
-    "v2: window_days -> 7; approval_limit_usd -> 100.0"
+    "v2: window_days -> 7; approval_limit_usd -> 100.0",
+    "v3: window_days -> 7; approval_limit_usd -> 100.0"
   ]
 }
