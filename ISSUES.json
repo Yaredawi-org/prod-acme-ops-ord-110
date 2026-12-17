@@ -41,10 +41,22 @@
       "github_issue_number": 4,
       "title": "[v4] Implement change: Policy update: approval limit drops to $100 and window ",
       "body": "Order `ord-153` (Run `run-verify-2`):\n\nPolicy update: approval limit drops to $100 and window changes to 7 days.\n\nFeedback: Initial build",
-      "status": "open",
+      "status": "closed",
       "labels": [
         "change",
         "v4"
+      ],
+      "closed_by_commit": "4e8b7fc62eaebad5765d02c3a44b0df33b02dc7c"
+    },
+    {
+      "id": 5,
+      "github_issue_number": 5,
+      "title": "[v5] Implement change: Policy update: approval limit drops to $100 and window ",
+      "body": "Order `ord-1000` (Run `run-verify-2`):\n\nPolicy update: approval limit drops to $100 and window changes to 7 days.\n\nFeedback: Initial build",
+      "status": "open",
+      "labels": [
+        "change",
+        "v5"
       ]
     }
   ]
